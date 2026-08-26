@@ -1,4 +1,8 @@
 # Lead Collector & Organizer
+An end-to-end lead management automation built with n8n, connecting a form webhook to validation, request classification, and Google Sheets storage.
+## Demo
+
+The workflow receives a lead submission, validates the required fields, automatically classifies the request, and stores the organized lead in Google Sheets.
 
 A practical n8n automation that collects leads from a form, validates the submitted data, classifies the lead based on the request, and stores the organized result in Google Sheets.
 
