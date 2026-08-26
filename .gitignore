@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local n8n data
+.n8n/
+
+# Logs
+*.log
